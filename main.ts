@@ -17,7 +17,7 @@ Invoice each job on delivery via Stripe Payment Link (50% upfront); payouts land
 
 Realistic: 7 sales from 120 DMs is the hard part — newcomers average 2-4. Fallback: upsell 4 buyers to $250 bundles = $1,000.
 
-7 x $150 = $1,050. Minus $35 = $1,015 net. The agent writes; you sell. Selling is the job.`;
+7 x $150 = $1,050. Minus $35 = $1,015 net. The agent writes; you sell. Selling is the job. No sales by Day 3? Halve the price, double the DMs.`;
 
 const MAX = 900;
 if (TEXT.length > MAX) throw new Error(`entry is ${TEXT.length} chars, max ${MAX}`);
